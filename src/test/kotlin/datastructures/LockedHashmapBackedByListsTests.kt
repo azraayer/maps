@@ -1,5 +1,5 @@
 package datastructures
-/*
+
 import kotlin.test.Test
 import kotlin.test.assertNull
 
@@ -17,4 +17,3 @@ class LockedHashmapBackedByListsTests : ThreadSafeCustomMutableMapTestsParent() 
         assertNull(emptyThreadSafeMapIntString()[0])
     }
 }
-*/
